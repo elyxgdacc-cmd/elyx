@@ -1,1 +1,12 @@
-
+{
+  "geode": "4.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "elyx.elyx",
+  "name": "ELYX",
+  "version": "1.0.0",
+  "developer": "Elyx",
+  "description": "A neon-style Geometry Dash utility and customization mod.",
+  "dependencies": {}
+}
