@@ -1,4 +1,4 @@
-name: ELYX Test
+name: ELYX Test 2
 
 on:
   workflow_dispatch:
