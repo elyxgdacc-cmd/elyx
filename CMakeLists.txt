@@ -12,5 +12,7 @@ if (NOT DEFINED ENV{GEODE_SDK})
     message(FATAL_ERROR "Unable to find Geode SDK! Set GEODE_SDK to your Geode SDK directory.")
 endif()
 
+set(GEODE_DISABLE_FMT_CONSTEVAL ON)
+
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 setup_geode_mod(${PROJECT_NAME})
